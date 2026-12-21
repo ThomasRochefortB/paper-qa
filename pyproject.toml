@@ -38,7 +38,7 @@ dependencies = [
     "jinja2>=3.1.6",
     # Later LiteLLM lines require Pydantic>=2.11, incompatible with fh-llm-client.
     # Keep this audited backport until that upstream client constraint is lifted.
-    "litellm==1.100.4",
+    "litellm==1.101.3",
     "numpy",
     "pybtex>=0.26.1",  # No pkg_resources dependency; compatible with patched setuptools
     "pydantic-settings",
